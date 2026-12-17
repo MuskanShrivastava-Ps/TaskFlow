@@ -1,0 +1,8 @@
+# Secrets & environment variables
+.env
+
+#dependencies
+node_modules/
+
+# README
+README.md
