@@ -1,6 +1,6 @@
 
 import { NavLink } from 'react-router-dom';
-import Logo from './logo';
+import Logo from './Logo.jsx';
 
 import {
     LayoutDashboard,

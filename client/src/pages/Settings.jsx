@@ -1,8 +1,8 @@
 import { useState } from 'react';
-import SettingsSidebar from '../components/settings/settingssidebar';
-import ProfileSettings from '../components/settings/ProfileSettings';
-import ChangePassword from '../components/settings/ChangePasword';
-import LogoutSettings from '../components/settings/Logout';
+import SettingsSidebar from '../components/settings/SettingsSidebar.jsx';
+import ProfileSettings from '../components/settings/ProfileSettings.jsx';
+import ChangePassword from '../components/settings/ChangePasword.jsx';
+import LogoutSettings from '../components/settings/Logout.jsx';
 
 function Settings() {
 

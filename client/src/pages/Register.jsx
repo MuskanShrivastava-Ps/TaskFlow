@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { Eye, EyeOff } from 'lucide-react';
 import api from '../api/axio.js';
-import Logo from '../components/logo.jsx';
+import Logo from '../components/Logo.jsx';
 
 function Register() {
     const navigate = useNavigate();
