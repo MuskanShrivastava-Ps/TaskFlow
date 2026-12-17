@@ -14,4 +14,4 @@ route.delete('/:id', AuthMiddleware, deleteById);
 
 
 
-export default route; 
+export default route;   
